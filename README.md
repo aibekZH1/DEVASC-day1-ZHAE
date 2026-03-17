@@ -1,1 +1,1 @@
-## Progress: Day2 A done
+## Progress: Day2 A and B completed
